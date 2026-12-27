@@ -1,0 +1,54 @@
+/* Nút Mua */
+.button.button.button.auren-mua{background-color:#7a6238!important;border-color:#7a6238!important;color:#fff!important;padding-left:1.6em;padding-right:1.6em}
+.button.button.button.auren-mua:hover{background-color:#5f4b29!important;border-color:#5f4b29!important}
+.product-info form.cart:not(.variations_form):not(.grouped_form),.product-info .variations_button{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px}
+.product-info form.cart .quantity{flex:none;margin:0}
+.product-info form.cart .single_add_to_cart_button,.product-info form.cart .auren-mua{flex:1 1 auto;width:auto;margin:0;padding-left:14px;padding-right:14px;white-space:nowrap}
+@media(min-width:850px) and (max-width:1300px),(max-width:480px){.product-info form.cart .quantity{flex:0 0 100%}}
+.sticky-add-to-cart--active .auren-mua{margin:0 0 0 .5em}
+/* Nút So sánh */
+.auren-ss{display:inline-flex;align-items:center;gap:8px;min-height:36px;margin:8px 0 0;padding:4px 0;border:0;background:none;color:#4a4945;font-size:14px;font-weight:500;line-height:1.3;text-transform:none;letter-spacing:0;cursor:pointer}
+.auren-ss::before{content:"";flex:none;width:18px;height:18px;border:1.5px solid #8d8c86;border-radius:4px;background:#fff}
+.auren-ss:hover{color:#7a6238}
+.auren-ss[aria-pressed=true]{color:#191919}
+.auren-ss[aria-pressed=true]::before{border-color:#7a6238;background:#7a6238 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%23fff' stroke-width='2.4'%3E%3Cpath d='M4 9.2l3.4 3.4L14 6'/%3E%3C/svg%3E") center/16px}
+.product-small .auren-ss{align-self:center;margin-bottom:0}
+.product-info .auren-ss{display:flex;margin:0 0 16px;min-height:44px}
+.auren-ss:focus-visible,.auren-thanh :focus-visible,.auren-sosanh :focus-visible{outline:3px solid #b8a88a;outline-offset:2px}
+/* Thanh nổi góc trái */
+.auren-thanh{position:fixed;left:20px;bottom:20px;z-index:999;display:flex;align-items:center;height:52px;border-radius:26px;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.24);max-width:calc(100vw - 100px)}
+.auren-thanh[hidden],.auren-khong-so-sanh .auren-thanh,.woocommerce-checkout .auren-thanh,.woocommerce-cart .auren-thanh{display:none}
+.auren-thanh a{display:flex;align-items:center;height:52px;padding:0 6px 0 20px;color:#191919;font-weight:600;font-size:15px;white-space:nowrap}
+.auren-thanh a:hover{color:#7a6238}
+.auren-thanh button{width:44px;height:44px;min-height:44px;margin:0 4px 0 0;padding:0;border:0;background:none;color:#4a4945;font-size:22px;line-height:44px;cursor:pointer}
+.auren-thanh p{position:absolute;left:0;bottom:60px;margin:0;padding:10px 14px;border-radius:12px;background:#191919;color:#fff;font-size:14px;line-height:1.4;width:max-content;max-width:260px}
+.auren-thanh p:empty{display:none}
+@media(min-width:550px){body:has(.sticky-add-to-cart--active) .auren-thanh{bottom:84px}}
+@media(max-width:549px){.auren-thanh{left:14px;bottom:14px}body:has(.sticky-add-to-cart--active) .auren-thanh{bottom:96px}}
+/* Trang so sánh */
+.auren-sosanh{max-width:1240px;margin:0 auto;padding:44px 20px 70px}
+.auren-sosanh h1{margin:0 0 24px;font-size:clamp(28px,4vw,42px);line-height:1.15}
+.auren-them{margin:0 0 24px;max-width:560px}
+.auren-them label{font-size:15px;margin-bottom:6px}
+.auren-them div{display:flex;gap:10px}
+.auren-them select{margin:0;height:46px;min-width:0;flex:1}
+.auren-them .button{margin:0;height:46px;min-height:46px;line-height:46px;padding:0 22px}
+.auren-khac{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500}
+.auren-khac input{margin:0;width:18px;height:18px}
+.auren-cuon{overflow-x:auto;border:1px solid #e4e3df;border-radius:14px}
+.auren-cuon table{margin:0;table-layout:fixed;width:100%;min-width:calc(150px + var(--so-may)*200px)}
+.auren-cuon table tr>th,.auren-cuon table tr>td{padding:14px 16px;vertical-align:top;text-align:left;font-size:15px;line-height:1.55;border-bottom:1px solid #ecebe7;color:#191919;text-transform:none;letter-spacing:0}
+.auren-cuon tbody tr:last-child>*{border-bottom:0}
+.auren-cuon tr>:first-child{position:sticky;left:0;z-index:1;width:150px;background:#f5f5f3}
+.auren-cuon tbody th{font-weight:600}
+.auren-cuon table thead tr>th{position:relative;font-weight:400;padding-top:20px}
+.auren-cuon thead img{display:block;width:100%;max-width:150px;height:150px;object-fit:contain;margin:0 auto 12px}
+.auren-cuon thead b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-weight:600;line-height:1.4;color:#191919}
+.auren-gia{display:block;margin:8px 0 12px;font-weight:600}
+.auren-gia ins{text-decoration:none}
+.auren-cuon thead .button{margin:0;width:100%;padding:0 10px}
+.auren-bo{position:absolute;top:6px;right:6px;width:36px;height:36px;border-radius:50%;background:#fff;text-align:center;font-size:22px;line-height:36px;color:#4a4945}
+.auren-bo:hover{background:#f0efeb;color:#191919}
+.auren-ko{color:#6d6c67}
+.auren-chi-khac .auren-giong{display:none}
+@media(max-width:549px){.auren-cuon tr>:first-child{width:104px}.auren-cuon table{min-width:calc(104px + var(--so-may)*160px)}.auren-cuon table tr>th,.auren-cuon table tr>td{padding:12px 10px;font-size:14px}.auren-cuon thead img{height:110px}}
